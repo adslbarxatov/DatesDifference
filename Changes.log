@@ -1,5 +1,8 @@
 Dates difference: changes log
 
+Version 4.0.5:
+• Updated the method of retrieving of the release version
+
 Version 4.0.4:
 • Android: the app targets API 37 / .NET 11 now;
 • Internal assemblies have been updated
